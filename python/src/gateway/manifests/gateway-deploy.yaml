@@ -20,7 +20,8 @@ spec:
     spec:
       containers:
         - name: gateway
-          image: yaroslavdockerfrst/gateway
+          image: gokulkris/gateway:latest
+          imagePullPolicy: Never
           envFrom:
             - configMapRef:
                 name: gateway-configmap

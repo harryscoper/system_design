@@ -4,7 +4,24 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c2a5373-69d5-411e-902b-4f910e4636a0" name="Changes" comment="" />
+    <list default="true" id="3c2a5373-69d5-411e-902b-4f910e4636a0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/system_design.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/system_design.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/auth/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/auth/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/auth/init.sql" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/auth/init.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/auth/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/auth/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/auth/server.py" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/auth/server.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/converter/consumer.py" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/converter/consumer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/gateway/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/gateway/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/gateway/auth/validate.py" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/gateway/auth/validate.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/gateway/auth_svc/access.py" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/gateway/auth_svc/access.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/gateway/manifests/gateway-deploy.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/gateway/manifests/gateway-deploy.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/gateway/manifests/secret.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/gateway/manifests/secret.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/gateway/manifests/service.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/gateway/manifests/service.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/gateway/server.py" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/gateway/server.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/src/gateway/storage/util.py" beforeDir="false" afterPath="$PROJECT_DIR$/python/src/gateway/storage/util.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,7 +33,7 @@
     </persistenceIdMap>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="4138" />
+    <option name="cachedIndexableFilesCount" value="4202" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -61,11 +78,12 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/Users/user/Desktop/project/kwaygon/system_design",
+    "last_opened_file_path": "/Users/user/Desktop/project/kwaygon/system_design/python/src/gateway",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -82,6 +100,13 @@
   <component name="RecapUselessUpdatesCounter">
     <option name="suspendCountdown" value="0" />
   </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/python/src/gateway" />
+      <recent name="$PROJECT_DIR$/python/src/converter" />
+      <recent name="$PROJECT_DIR$/python/src" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="Unnamed" type="Python.FastAPI" nameIsGenerated="true">
       <option name="file" value="$PROJECT_DIR$/python/src/gateway/server.py" />
@@ -95,6 +120,7 @@
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="launchJavascriptDebuger" value="false" />
@@ -104,8 +130,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.30387.25" />
-        <option value="bundled-python-sdk-89161513a3c2-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.25" />
+        <option value="bundled-js-predefined-d6986cc7102b-3bd3a6803838-JavaScript-PY-261.22158.220" />
+        <option value="bundled-python-sdk-5d36be30529c-b61e75351b1f-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.22158.220" />
       </set>
     </attachedChunks>
   </component>
@@ -142,7 +168,21 @@
       <workItem from="1770153098663" duration="598000" />
       <workItem from="1770229080882" duration="1456000" />
       <workItem from="1770305788527" duration="1485000" />
-      <workItem from="1770443517686" duration="2738000" />
+      <workItem from="1770443517686" duration="3157000" />
+      <workItem from="1770551244839" duration="297000" />
+      <workItem from="1770551544325" duration="2230000" />
+      <workItem from="1771009887558" duration="1818000" />
+      <workItem from="1771224732920" duration="2401000" />
+      <workItem from="1771795198227" duration="1815000" />
+      <workItem from="1771828797180" duration="1067000" />
+      <workItem from="1772912521367" duration="4288000" />
+      <workItem from="1772977332199" duration="602000" />
+      <workItem from="1774042546174" duration="1505000" />
+      <workItem from="1774811296188" duration="609000" />
+      <workItem from="1775253228957" duration="340000" />
+      <workItem from="1775336218873" duration="613000" />
+      <workItem from="1775397109344" duration="1169000" />
+      <workItem from="1775411360894" duration="1473000" />
     </task>
     <servers />
   </component>
